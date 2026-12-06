@@ -48,7 +48,6 @@
 | [**GIMSI**](https://gimsi.app) | Group and proposal management for apaleo hotels: build an offer for a group in minutes, send the PDF, push the reservations straight into the PMS. Live since 2022, certified in the apaleo Store, 27+ hotels, 7,000+ offers, 110,000+ reservations. | Laravel, Livewire, Tailwind, multi-tenant |
 | [**GoClearBalance**](https://goclearbalance.app) | Automated dunning for apaleo: finds overdue balances, sends staged notices with payment links, closes the case when the money arrives and keeps an audit trail of every step. | Laravel, Livewire, Horizon, webhooks |
 | [**BMD Connector**](https://bmd.hotecholution.com) | Monthly accounting exports from apaleo to BMD and DATEV with a mapping the hotel configures itself. Surfaces payment fees and chargebacks along the way. | Laravel, Livewire |
-| [**apaleo LeiwandLock connector**](https://github.com/padalton/apaleo_leiwandlock_connector) | Open-source bridge between apaleo and LeiwandLock, a QR-code room locking system I invented for the hotels I ran tech for. | PHP |
 
 Plus apaleo consulting: onboarding, migrations from legacy systems, custom integrations and a second opinion for in-house teams.
 
